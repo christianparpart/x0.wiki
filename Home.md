@@ -10,10 +10,19 @@ Welcome to the x0 wiki!
 * [How to Build x0](https://github.com/trapni/x0/wiki/How-to-Build-x0)
 * Test the webserver with Instant mode
 
-## Configuration
-
-## Let's use FastCGI
+## Flow & Configuration Documentation
 
 ## Plugins
-
-## Documentation
+* CGI/1.1 & FastCGI support
+* HTTP reverse proxy support
+* Name based virtual hosting
+* SSL connection encryption
+* Dynamic content compression
+* Basic authentication
+* Advanced dynamic load balancer
+* Request path aliasing
+* Automatic directory listing generation
+* Apache-style access log
+* User-directory support
+* Browser match support
+* Customized Expires and Cache-Control response header control
