@@ -4,7 +4,7 @@ Welcome to the x0 wiki!
 
 ## Get started
 
-1. Introduction of x0
+1. [Introduction of x0]
 2. Installation requirements
 3. Required dependencies
 4. [How to Build x0](https://github.com/trapni/x0/wiki/How-to-Build-x0)
