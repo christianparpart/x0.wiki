@@ -8,7 +8,7 @@ Welcome to the x0 wiki!
 2. Installation requirements
 3. Required dependencies
 4. [How to Build x0](https://github.com/trapni/x0/wiki/How-to-Build-x0)
-5. Test the webserver with Instant mode
+5. [Test x0 with Instant Mode](https://github.com/trapni/x0/wiki/Test-x0-with-Instant-Mode)
 
 ## Flow & Configuration Documentation
 1. Flow Syntax
