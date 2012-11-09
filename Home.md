@@ -3,7 +3,7 @@ Welcome to the x0 wiki!
 **Wiki is under construction, please back later.**
 
 # How to build x0
-`test`
+`
 # Install git and clone repository
 apt-get install git && git clone git://github.com/trapni/x0.git
 
@@ -23,4 +23,4 @@ sudo mkdir /opt/x0 && sudo chown ${USER} /opt/x0
 make && sudo make install
 
 # Run web server on port 8080
-/src/x0d --instant=/www/htdocs,8080
+/src/x0d --instant=/www/htdocs,8080`
