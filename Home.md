@@ -12,7 +12,8 @@ Welcome to the x0 wiki!
 
 ## Flow & Configuration Documentation
 1. Flow Syntax
-2. x0d configuration file
+2. My first x0 configuration file
+3. To go further
 
 ## Plugins
 * CGI/1.1 & FastCGI support
