@@ -4,13 +4,15 @@ Welcome to the x0 wiki!
 
 ## Get started
 
-* Introduction of x0
-* Installation requirements
-* Required dependencies
-* [How to Build x0](https://github.com/trapni/x0/wiki/How-to-Build-x0)
-* Test the webserver with Instant mode
+1. Introduction of x0
+2. Installation requirements
+3. Required dependencies
+4. [How to Build x0](https://github.com/trapni/x0/wiki/How-to-Build-x0)
+5. Test the webserver with Instant mode
 
 ## Flow & Configuration Documentation
+1. Flow Syntax
+2. x0d configuration file
 
 ## Plugins
 * CGI/1.1 & FastCGI support
