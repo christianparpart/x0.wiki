@@ -1,6 +1,6 @@
 # Introduction
 
-# Setup Function API
+# Setup API
 
 ### director.create(NAME, BACKEND_1 => URL_1, ..., BACKEND_n => URL_n)
 
