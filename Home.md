@@ -22,7 +22,7 @@ Welcome to the x0 wiki!
 * SSL connection encryption
 * Dynamic content compression
 * Basic authentication
-* Advanced dynamic load balancer
+* [Advanced Dynamic Load Balancer](https://github.com/trapni/x0/wiki/plugins/director)
 * Request path aliasing
 * Automatic directory listing generation
 * Apache-style access log
