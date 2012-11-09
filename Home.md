@@ -15,4 +15,4 @@ Welcome to the x0 wiki!
 
 ## Plugins
 
-## Let's use FastCGI
+## Others
