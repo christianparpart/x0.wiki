@@ -16,11 +16,13 @@ These kind of load balancers can by dynamically modified, including adding new b
 
 ## director.pass(NAME, [BACKEND])
 
-...
+Passes the request to a given load balancer `NAME`.
+
+If `BACKEND` is specified and a non-empty string, the request will not be load balanced but directly handled to the backend identified by this name, if you don't know when to use it, you don't need it.
 
 ## director.api()
 
-provides a JSON API to the client.
+Provides a JSON API to the client.
 
 # JSON API
 
