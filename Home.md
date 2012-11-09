@@ -1,6 +1,6 @@
 Welcome to the x0 wiki!
 
-**Wiki is under construction, please back later.**
+**The wiki is under construction, please come back later.**
 
 ## Get started
 
