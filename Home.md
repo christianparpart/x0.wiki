@@ -26,3 +26,6 @@ Welcome to the x0 wiki!
 * User-directory support
 * Browser match support
 * Customized Expires and Cache-Control response header control
+
+## Tricks
+* Security
