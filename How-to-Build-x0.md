@@ -17,6 +17,3 @@
 
 ### Now compiling should just work
     make && sudo make install
-
-### Run web server on port 8080
-    /path/to/x0d --instant=/www/htdocs,8080
