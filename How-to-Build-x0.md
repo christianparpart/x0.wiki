@@ -10,7 +10,7 @@
     sed -i -e 's/\(LLVM_SUPPORTED_VERSION \)"3.1"/\1"3.0"/' CMakeLists.txt
 
 ### Now run cmake to bootstrap build
-    cmake -DCMAKE_BUILD_TYPE=debug -DCMAKE_INSTALL_PREFIX=/opt/x0 -DLLVM_CONFIG_EXECUTABLE=/usr/bin/llvm-config-3.0 \
+    cmake -DCMAKE_BUILD_TYPE=debug -DCMAKE_INSTALL_PREFIX=/opt/x0 -DLLVM_CONFIG_EXECUTABLE=/usr/bin/llvm-config-3.0
 
 ### Ensure installation target prefix
     sudo mkdir /opt/x0 && sudo chown ${USER} /opt/x0
