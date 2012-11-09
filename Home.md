@@ -8,7 +8,7 @@ Welcome to the x0 wiki!
 * Installation requirements
 * Required dependencies
 * [How to Build x0](https://github.com/trapni/x0/wiki/How-to-Build-x0)
-* Test the webserver using Instant mode
+* Test the webserver with Instant mode
 
 ## Configuration
 
