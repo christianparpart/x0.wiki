@@ -11,8 +11,11 @@ Description here
 ### For Ubuntu 12.04 LTS, patch CMakeLists.txt
     sed -i -e 's/\(LLVM_SUPPORTED_VERSION \)"3.1"/\1"3.0"/' CMakeLists.txt
 
-### Now run cmake to bootstrap build
+### Now run cmake to bootstrap build (Ubuntu 12.04 LTS)
     cmake -DCMAKE_BUILD_TYPE=debug -DCMAKE_INSTALL_PREFIX=/opt/x0 -DLLVM_CONFIG_EXECUTABLE=/usr/bin/llvm-config-3.0
+
+### Now run cmake to bootstrap build (others)
+    cmake -DCMAKE_BUILD_TYPE=debug -DCMAKE_INSTALL_PREFIX=/opt/x0 -DLLVM_CONFIG_EXECUTABLE=/usr/bin/llvm-config-3.1
 
 ### Ensure installation target prefix
     sudo mkdir /opt/x0 && sudo chown ${USER} /opt/x0
