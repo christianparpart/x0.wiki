@@ -4,9 +4,9 @@ Description here
     apt-get install git && git clone git://github.com/trapni/x0.git
 
 ### Installs required dependencies
-    sudo apt-get install make cmake gcc libcppunit-dev libgnutls28-dev libgcrypt11-dev \
+    sudo apt-get install make cmake gcc g++ libcppunit-dev libgnutls28-dev libgcrypt11-dev \
     libmysqlclient-dev libev-dev zlib1g-dev libbz2-dev llvm-3.0-dev pkg-config \
-    libpcre3-dev libfcgi-dev libev-dev g++
+    libpcre3-dev libfcgi-dev libev-dev librrd-dev
 
 ### For Ubuntu 12.04 LTS, patch CMakeLists.txt
     sed -i -e 's/\(LLVM_SUPPORTED_VERSION \)"3.1"/\1"3.0"/' CMakeLists.txt
