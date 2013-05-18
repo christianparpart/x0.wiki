@@ -32,6 +32,8 @@
 
 ### Tests
 
+    weighttp -t 4 -k -c 512 -n 1000000 http://localhost:8080/
+
     epoll:
      1 worker: finished in 11 sec, 691 millisec and 115 microsec, 85535  req/s, 18203 kbyte/s
      2 worker: finished in  7 sec, 418 millisec and 544 microsec, 134797 req/s, 28687 kbyte/s
