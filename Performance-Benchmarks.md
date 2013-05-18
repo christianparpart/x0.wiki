@@ -5,7 +5,10 @@
 * OS Distribution: Gentoo Linux
 * OS Kernel: 3.9.1-gentoo-r1
 * Misc: Desktop environment with at least KDE, Skype, Chromium running
-* Compiler: Clang 3.4 trunk (2013-05-27)
+* Compiler: Clang 3.4 (trunk 182202, 2013-05-27)
+* Compiler flags: `-O3 -g -DNDEBUG -DXZERO_NDEBUG=1 -march=native -mtune=native`
+
+`x0d` was compiled in release mode
 
 ### x0 Configuration
 
@@ -37,4 +40,3 @@
      4 worker: finished in  4 sec, 520 millisec and 299 microsec, 221224 req/s, 47080 kbyte/s
      6 worker: finished in  3 sec, 177 millisec and 78 microsec,  314754 req/s, 66985 kbyte/s
     12 worker: finished in  2 sec, 546 millisec and 407 microsec, 392710 req/s, 76295 kbyte/s
-
