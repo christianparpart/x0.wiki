@@ -8,8 +8,6 @@
 * Compiler: Clang 3.4 (trunk 182202, 2013-05-27)
 * Compiler flags: `-O3 -g -DNDEBUG -DXZERO_NDEBUG=1 -march=native -mtune=native`
 
-`x0d` was compiled in release mode
-
 ### x0 Configuration
 
     handler setup {
