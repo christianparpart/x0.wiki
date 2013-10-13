@@ -12,7 +12,7 @@ Welcome to the x0 wiki!
 6. [Performance Benchmarks](https://github.com/xzero/x0/wiki/Performance-Benchmarks)
 
 ## Flow & Configuration Documentation
-1. [Flow Syntax]
+1. [[Flow Syntax]]
 2. My first x0 configuration file
 3. To go further
 
