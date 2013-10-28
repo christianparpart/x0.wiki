@@ -13,11 +13,10 @@ Uses the x0 standard HTTP request chain.
 
 The payload is passed as message body and can be any arbitrary data.
 
-### FFP API
+When posting a new payload, the HTTP request may specify a custom priority as HTTP request header to implement priorities. Priorities are numbers. The higher to more irrelevant.
 
-Exposes a custom TCP listener using the FFP message protocol. Worker connect to this port
-to blocking(/non-blocking?) poll for new messages to work on.
+### FastRPC Worker API
 
-### Questions
+Workers may connect via a custom FastRPC (TCP/IP) API to the queuing server.
 
-- how to specify priorities? (in HTTP API, a request header will do)
+The worker will then get new work items pushed as they arrive.
