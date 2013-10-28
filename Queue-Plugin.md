@@ -1,5 +1,3 @@
-## Queue Plugin
-
 - think of a Redis queue replacement
 
 Basic idea is to implement a queue server. A queue item can be anything that can be represented as a (binary) string.
