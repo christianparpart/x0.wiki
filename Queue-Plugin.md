@@ -17,3 +17,7 @@ The payload is passed as message body and can be any arbitrary data.
 
 Exposes a custom TCP listener to accept FFP requests and send FFP responses.
 
+
+### Questions
+
+- how to specify priorities? (in HTTP API, a request header will do)
