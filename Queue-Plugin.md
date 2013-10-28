@@ -15,7 +15,7 @@ The payload is passed as message body and can be any arbitrary data.
 
 When posting a new payload, the HTTP request may specify a custom priority as HTTP request header to implement priorities. Priorities are numbers. The higher to more irrelevant.
 
-### FastRPC Worker API
+### FFP Worker API
 
 Workers may connect via a custom FastRPC (TCP/IP) API to the queuing server.
 
