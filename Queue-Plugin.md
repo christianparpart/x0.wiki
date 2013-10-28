@@ -15,8 +15,8 @@ The payload is passed as message body and can be any arbitrary data.
 
 ### FFP API
 
-Exposes a custom TCP listener to accept FFP requests and send FFP responses.
-
+Exposes a custom TCP listener using the FFP message protocol. Worker connect to this port
+to blocking(/non-blocking?) poll for new messages to work on.
 
 ### Questions
 
